@@ -12,7 +12,7 @@ class Product extends Model
 {
     // fillable protection des colonnes
     protected $fillable = [
-        'name','description','photo','miniature','price','discount','stock'
+        'name','description','photo','miniature','price','discount','stock','category_id'
 
     ];
 
